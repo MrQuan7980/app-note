@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_black">#FF000000</color>
+    <color name="color_white">#FFFFFFFF</color>
+    <color name="text_view">#6f6d7b</color>
+    <color name="color_button">#706fc8</color>
+    <color name="color_input">#262636</color>
+
+    <!-- App theme colors -->
+    <color name="color_background_primary">#1f1d2c</color>
+    <color name="color_primary">#706fc8</color>
+    <color name="color_or_primary">#fbf9ff</color>
+    <color name="color_secondary">#b390fb</color>
+    <color name="color_or_secondary">#f3e4fe</color>
+
+    <!-- UI surface colors -->
+    <color name="color_surface">#6F6F89</color>
+    <color name="color_surface_variant">#2d2d3d</color>
+
+    <!-- Color circle -->
+    <color name="color_circle_layer_1">#342f37</color>
+    <color name="color_circle_layer_2">#82665b</color>
+    <color name="color_circle_layer_3">#c6957c</color>
+    <color name="color_circle_layer_4">#e49f84</color>
+
+    <!-- Color square -->
+    <color name="color_square_layer_1">#6F6F89</color>
+    <color name="color_square_layer_2"> #9076b8</color>
+    <color name="color_square_layer_3">#b893f9</color>
+
+    <!-- Color regular quadrilateral -->
+    <color name="color_regular_quadrilateral_1">#243f44</color>
+    <color name="color_regular_quadrilateral_2">#26746c</color>
+    <color name="color_regular_quadrilateral_3">#52e7df</color>
+
+    <!-- Color dot -->
+    
+    <color name="color_dot_layer_1">#32303e</color>
+    <color name="color_dot_layer_2">#f8f7f9</color>
+    
+    <!-- Color home notes -->
+    <color name="color_yellow">#ffc14b</color>
+    <color name="color_input_notes">#353549</color>
+    <color name="color_title_item_notes">#f7f7f8</color>
+    
+</resources>

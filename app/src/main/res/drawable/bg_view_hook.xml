@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="50dp"
+    android:height="30dp"
+    android:viewportWidth="50"
+    android:viewportHeight="30">
+
+    <!-- Móc chữ C ngược -->
+    <path
+        android:strokeColor="#555466"
+        android:strokeWidth="5"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M5,20 A20,20 0 0,1 45,25"/>
+</vector>

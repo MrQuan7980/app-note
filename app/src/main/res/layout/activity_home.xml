@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/color_background_primary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".clear_architecture.presentation.note.fragment.home.HomeNotesActivity">
+
+    <FrameLayout
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:id="@+id/frameLayout"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="30dp">
+
+        <TextView
+            android:textSize="25sp"
+            android:textColor="@color/color_white"
+            android:textStyle="bold"
+            android:fontFamily="@font/font"
+            android:text="Notes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Edit"
+            android:textColor="@color/text_view"
+            android:layout_marginTop="3dp"
+            android:textSize="19sp"
+            android:layout_marginStart="75dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <ImageView
+            android:tint="@color/text_view"
+            android:layout_marginStart="130dp"
+            android:layout_gravity="center_horizontal"
+            android:src="@drawable/icon_search"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            tools:ignore="UseAppTint" />
+
+        <ImageView
+            android:tint="@color/text_view"
+            android:layout_gravity="end"
+            android:src="@drawable/icon_menu"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            tools:ignore="UseAppTint" />
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayoutMain"
+        app:layout_constraintTop_toBottomOf="@id/setUpFragment"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/setUpFragment"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_gravity="bottom"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/frameLayout">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:baselineAligned="false">
+
+            <include
+                android:id="@+id/buttonItemAll"
+                layout="@layout/edit_button_item" />
+            <include
+                android:id="@+id/buttonItemFolder"
+                layout="@layout/edit_button_item" />
+
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

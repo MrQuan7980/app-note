@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">note app</string>
+    <string name="title_activity_front_page">Daily Notes</string>
+    <string name="text_activity_front_page">Take notes, reminders, set targets, \n collect resources, and secure privacy</string>
+    <string name="text_button_front_page">Get Started</string>
+    <string name="text_activity_sign_in">Sign In</string>
+    <string name="text_activity_sign_up">Sign Up</string>
+    <string name="text_activity_sign_in_forgot"><u>Forgot password ?</u></string>
+    <string name="text_hint_email">Enter email</string>
+    <string name="text_hint_phone">Enter phone</string>
+    <string name="text_hint_password">Enter password</string>
+    <string name="text_hint_first">First name</string>
+    <string name="text_hint_last">Last name</string>
+    <string name="title_activity_forgot_password">Forgot Password</string>
+    <string name="text_activity_forgot_password">Please enter your email address to receive\n a verification code.</string>
+    <string name="button_activity_forgot_password">Send Code</string>
+    <string name="title_activity_verify_otp">Verify Code</string>
+    <string name="text_activity_verify_otp">Enter the verification code we sent to your email.</string>
+    <string name="text_activity_verify_otp_send_back">You have\'t received the code?</string>
+    <string name="button_activity_verify_otp">Verify</string>
+    <string name="title_activity_reset_password">Reset Password</string>
+    <string name="text_activity_reset_password">Enter your new password below.</string>
+    <string name="button_activity_reset_password">Save</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

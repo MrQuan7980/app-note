@@ -1,0 +1,176 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NoteApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.NoteApp" parent="Base.Theme.NoteApp" />
+
+    <style name="bg_input_verify_otp">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:background">@drawable/bg_view_verify_otp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:inputType">number</item>
+        <item name="android:textColor">@color/color_white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:maxLength">1</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    
+    <style name="bg_view_square_center">
+        <item name="android:alpha">0.9</item>
+        <item name="android:background">@drawable/bg_view_center</item>
+        <item name="android:layout_width">210dp</item>
+        <item name="android:layout_height">250dp</item>
+    </style>
+
+    <style name="bg_view_icon_back">
+        <item name="android:background">@drawable/bg_view_back</item>
+        <item name="android:layout_margin">16dp</item>
+        <item name="android:layout_width">36dp</item>
+        <item name="android:layout_height">36dp</item>
+    </style>
+
+    <style name="bg_view_text_auth">
+        <item name="android:textSize">16.sp</item>
+        <item name="android:layout_margin">16dp</item>
+        <item name="android:textColor">@color/color_surface</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="bg_view_item_hook">
+        <item name="android:background">@drawable/bg_view_hook</item>
+        <item name="android:textColor">@color/color_surface</item>
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+    </style>
+
+    <style name="bg_view_item_polka_dots">
+        <item name="android:background">@drawable/bg_view_dot</item>
+        <item name="android:textColor">@color/color_surface</item>
+        <item name="android:layout_width">15dp</item>
+        <item name="android:layout_height">15dp</item>
+    </style>
+
+    <style name="bg_view_quadrilateral">
+        <item name="android:alpha">0.7</item>
+        <item name="android:background">@drawable/bg_view_quadrilateral</item>
+        <item name="android:layout_width">85dp</item>
+        <item name="android:layout_height">85dp</item>
+    </style>
+
+    <style name="bg_view_circle">
+        <item name="android:alpha">0.7</item>
+        <item name="android:background">@drawable/bg_view_circle</item>
+        <item name="android:layout_width">85dp</item>
+        <item name="android:layout_height">85dp</item>
+    </style>
+
+    <style name="bg_view_square">
+        <item name="android:alpha">0.7</item>
+        <item name="android:padding">21dp</item>
+        <item name="android:background">@drawable/bg_view_square</item>
+        <item name="android:layout_width">75dp</item>
+        <item name="android:layout_height">75dp</item>
+    </style>
+
+    <style name="view_frame_layout_hook">
+        <item name="android:layout_width">200dp</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="style_view_edittext_auth">
+        <item name="android:paddingEnd">15dp</item>
+        <item name="android:paddingStart">15dp</item>
+        <item name="android:textSize">16.sp</item>
+        <item name="android:background">@drawable/bg_view_input</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_marginStart">15dp</item>
+        <item name="android:layout_marginEnd">15dp</item>
+        <item name="android:textColorHint">@color/text_view</item>
+        <item name="android:textColor">@color/color_white</item>
+    </style>
+
+    <style name="view_image_on_edittext">
+        <item name="android:layout_width">30dp</item>
+        <item name="android:layout_height">30dp</item>
+        <item name="android:layout_gravity">end</item>
+        <item name="android:layout_marginEnd">30dp</item>
+        <item name="android:layout_marginTop">15dp</item>
+    </style>
+
+    <style name="style_view_button_auth">
+        <item name="android:background">@drawable/bg_view_button</item>
+        <item name="android:layout_width">200dp</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:textColor">@color/color_white</item>
+        <item name="android:textSize">15.sp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:layout_marginStart">15dp</item>
+        <item name="android:layout_marginEnd">15dp</item>
+    </style>
+
+    <style name="style_view_progressbar">
+        <item name="android:indeterminateTint">@color/color_button</item>
+        <item name="android:layout_width">55dp</item>
+        <item name="android:layout_height">55dp</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+
+    <style name="style_text_view_title_auth">
+        <item name="android:textColor">@color/color_white</item>
+        <item name="android:textSize">25.sp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="style_text_forgot_auth">
+        <item name="android:textColor">@color/text_view</item>
+        <item name="android:textSize">16.sp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="buttonBarImageView">
+        <item name="android:layout_width">25dp</item>
+        <item name="android:layout_height">25dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:tint">@color/color_yellow</item>
+    </style>
+
+    <style name="buttonBarTextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/color_yellow</item>
+    </style>
+
+    <style name="buttonBarView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">4dp</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:layout_gravity">bottom</item>
+        <item name="android:background">@drawable/bg_view_yellow</item>
+    </style>
+
+    <style name="buttonBarLinearLayout">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">0.25</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+</resources>

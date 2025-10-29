@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:fitsSystemWindows="true"
+    android:background="@color/color_background_primary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".clear_architecture.presentation.auth.forgot_password.verify.VerifyOtpActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="@color/color_background_primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".clear_architecture.presentation.auth.forgot_password.verify.VerifyOtpActivity">
+
+        <ImageView
+            android:id="@+id/iconBack"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            style="@style/bg_view_icon_back"/>
+
+        <FrameLayout
+            style="@style/bg_view_quadrilateral"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="140dp"
+            android:layout_marginEnd="50dp"/>
+
+        <FrameLayout
+            style="@style/bg_view_item_polka_dots"
+            android:layout_marginTop="350dp"
+            android:layout_marginStart="35dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <FrameLayout
+            style="@style/bg_view_item_polka_dots"
+            android:layout_marginTop="180dp"
+            android:layout_marginStart="35dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <FrameLayout
+            style="@style/bg_view_item_polka_dots"
+            android:layout_marginTop="335dp"
+            android:layout_marginEnd="35dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <FrameLayout
+            style="@style/bg_view_item_polka_dots"
+            android:layout_marginTop="80dp"
+            android:layout_marginEnd="55dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <FrameLayout
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            style="@style/bg_view_circle"
+            android:layout_marginTop="263dp"
+            android:layout_marginStart="50dp"/>
+
+        <FrameLayout
+            android:id="@+id/layout_center"
+            android:layout_marginTop="100dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            style="@style/bg_view_square_center"/>
+
+        <FrameLayout
+            android:layout_marginTop="92dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            style="@style/view_frame_layout_hook">
+
+            <FrameLayout
+                style="@style/bg_view_item_hook"
+                android:layout_gravity="start"
+                android:layout_marginStart="10dp" />
+
+            <FrameLayout
+                style="@style/bg_view_item_hook"
+                android:layout_marginStart="50dp"
+                android:layout_gravity="start"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <FrameLayout
+                style="@style/bg_view_item_hook"
+                android:layout_gravity="center_horizontal"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <FrameLayout
+                style="@style/bg_view_item_hook"
+                android:layout_marginEnd="50dp"
+                android:layout_gravity="end"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <FrameLayout
+                style="@style/bg_view_item_hook"
+                android:layout_gravity="end"
+                android:layout_marginEnd="10dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+        </FrameLayout>
+
+        <FrameLayout
+            style="@style/bg_view_square"
+            android:id="@+id/bg_view_square"
+            android:layout_marginTop="-45dp"
+            android:layout_marginStart="-45dp"
+            app:layout_constraintStart_toEndOf="@id/layout_center"
+            app:layout_constraintTop_toBottomOf="@id/layout_center">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/icon_pen"
+                android:tint="@color/color_white"
+                tools:ignore="ContentDescription,UseAppTint"/>
+        </FrameLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bg_view_square"
+            app:layout_constraintVertical_bias="0.0"
+            tools:layout_editor_absoluteX="0dp">
+
+            <TextView
+                android:textSize="25sp"
+                android:fontFamily="@font/font"
+                android:text="@string/title_activity_verify_otp"
+                android:layout_marginTop="10dp"
+                style="@style/style_text_view_title_auth"/>
+
+            <TextView
+                android:textSize="16sp"
+                android:layout_marginTop="10dp"
+                style="@style/style_text_forgot_auth"
+                android:text="@string/text_activity_verify_otp" />
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                android:textColorHint="@color/text_view"
+                android:hint="@string/text_hint_email"
+                android:layout_marginTop="25dp"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                tools:ignore="RtlSymmetry" >
+
+                <EditText
+                    android:id="@+id/inputNumberOne"
+                    style="@style/bg_input_verify_otp" />
+
+                <EditText
+                    android:id="@+id/inputNumberTwo"
+                    android:layout_marginStart="5dp"
+                    style="@style/bg_input_verify_otp"/>
+
+                <EditText
+                    android:id="@+id/inputNumberThree"
+                    android:layout_marginStart="5dp"
+                    style="@style/bg_input_verify_otp"/>
+
+                <EditText
+                    android:id="@+id/inputNumberFour"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    style="@style/bg_input_verify_otp" />
+
+                <EditText
+                    android:id="@+id/inputNumberFive"
+                    style="@style/bg_input_verify_otp"/>
+
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_marginTop="90dp"
+                android:layout_width="match_parent"
+                android:layout_height="65dp">
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnVerifyOtp"
+                    android:text="@string/button_activity_verify_otp"
+                    style="@style/style_view_button_auth"/>
+
+                <ProgressBar
+                    android:id="@+id/progressbarVerifyOtp"
+                    style="@style/style_view_progressbar"/>
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_marginTop="45dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/btnSendBack"
+                    android:textSize="16sp"
+                    style="@style/style_text_forgot_auth"
+                    android:text="@string/text_activity_verify_otp_send_back" />
+
+                <ProgressBar
+                    android:id="@+id/progressbarSendOtp"
+                    android:visibility="gone"
+                    android:indeterminateTint="@color/color_white"
+                    android:layout_gravity="center"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"/>
+            </FrameLayout>
+
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/color_background_primary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".clear_architecture.presentation.auth.sign_up.SignUpActivity">
+
+    <ImageView
+        android:id="@+id/iconBack"
+        style="@style/bg_view_icon_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <FrameLayout
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        style="@style/bg_view_quadrilateral"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="50dp"/>
+
+    <FrameLayout
+        android:background="@drawable/bg_view_dot"
+        android:layout_marginTop="180dp"
+        style="@style/bg_view_item_polka_dots"
+        android:layout_marginStart="35dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <FrameLayout
+        style="@style/bg_view_item_polka_dots"
+        android:background="@drawable/bg_view_dot"
+        android:layout_marginTop="335dp"
+        android:layout_marginEnd="35dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <FrameLayout
+        style="@style/bg_view_item_polka_dots"
+        android:background="@drawable/bg_view_dot"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="55dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <FrameLayout
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        style="@style/bg_view_circle"
+        android:layout_marginTop="203dp"
+        android:layout_marginStart="50dp"/>
+
+    <FrameLayout
+        android:id="@+id/layout_center"
+        android:layout_marginTop="28dp"
+        style="@style/bg_view_square_center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" >
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_marginTop="22dp"
+        style="@style/view_frame_layout_hook"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            style="@style/bg_view_item_hook"
+            android:layout_gravity="start"
+            android:layout_marginStart="10dp" />
+
+        <FrameLayout
+            style="@style/bg_view_item_hook"
+            android:layout_marginStart="50dp"
+            android:layout_gravity="start"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <FrameLayout
+            style="@style/bg_view_item_hook"
+            android:layout_gravity="center_horizontal"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <FrameLayout
+            style="@style/bg_view_item_hook"
+            android:layout_marginEnd="50dp"
+            android:layout_gravity="end"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <FrameLayout
+            style="@style/bg_view_item_hook"
+            android:layout_gravity="end"
+            android:layout_marginEnd="10dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+    </FrameLayout>
+
+    <FrameLayout
+        style="@style/bg_view_square"
+        android:id="@+id/bg_view_square"
+        android:layout_marginTop="-45dp"
+        android:layout_marginStart="-45dp"
+        app:layout_constraintStart_toEndOf="@id/layout_center"
+        app:layout_constraintTop_toBottomOf="@id/layout_center">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_pen"
+            android:tint="@color/color_white"
+            tools:ignore="ContentDescription,UseAppTint"/>
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_marginTop="-10dp"
+        android:fitsSystemWindows="true"
+        app:layout_constraintTop_toBottomOf="@id/bg_view_square"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:padding="15dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintVertical_bias="0.0"
+                tools:layout_editor_absoluteX="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <EditText
+                        android:id="@+id/inputFirstName"
+                        android:layout_weight="1"
+                        android:paddingStart="15dp"
+                        android:inputType="text"
+                        android:paddingEnd="15dp"
+                        android:textSize="16.sp"
+                        android:layout_marginStart="15dp"
+                        android:textColorHint="@color/text_view"
+                        android:hint="@string/text_hint_first"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/bg_view_input"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        tools:ignore="RtlSymmetry" />
+
+                    <EditText
+                        android:id="@+id/inputLastName"
+                        android:layout_weight="1"
+                        android:inputType="text"
+                        android:paddingStart="15dp"
+                        android:paddingEnd="15dp"
+                        android:textSize="16.sp"
+                        android:layout_marginStart="15dp"
+                        android:layout_marginEnd="15dp"
+                        android:textColorHint="@color/text_view"
+                        android:hint="@string/text_hint_last"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/bg_view_input"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        tools:ignore="RtlSymmetry" />
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/inputEmail"
+                    android:inputType="textEmailAddress"
+                    style="@style/style_view_edittext_auth"
+                    android:hint="@string/text_hint_email"
+                    android:layout_marginTop="15dp"/>
+
+                <EditText
+                    android:id="@+id/inputPhone"
+                    android:inputType="phone"
+                    style="@style/style_view_edittext_auth"
+                    android:hint="@string/text_hint_phone"
+                    android:layout_marginTop="15dp"/>
+
+                <FrameLayout
+                    android:layout_marginTop="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp">
+                    <EditText
+                        android:id="@+id/inputPassword"
+                        android:inputType="textPassword"
+                        style="@style/style_view_edittext_auth"
+                        android:hint="@string/text_hint_password"/>
+
+                    <ImageView
+                        android:id="@+id/iconOffEye"
+                        style="@style/view_image_on_edittext"
+                        android:src="@drawable/icon_off_hide" />
+
+                    <ImageView
+                        android:id="@+id/iconOpenEye"
+                        style="@style/view_image_on_edittext"
+                        android:visibility="gone"
+                        android:src="@drawable/icon_open_hide" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_marginTop="35dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnSignUp"
+                        style="@style/style_view_button_auth"
+                        android:text="@string/text_activity_sign_up"/>
+
+                    <ProgressBar
+                        android:id="@+id/progressbarSignUp"
+                        style="@style/style_view_progressbar"/>
+                </FrameLayout>
+
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

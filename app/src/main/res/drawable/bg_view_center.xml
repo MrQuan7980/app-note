@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Nền chính -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp"/>
+            <solid android:color="@color/color_surface_variant"/>
+        </shape>
+    </item>
+
+    <!-- Thanh 1 -->
+    <item android:top="40dp" android:start="20dp" android:end="20dp" android:bottom="190dp">
+        <shape android:shape="rectangle">
+            <size android:height="30dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="@color/color_surface"/>
+        </shape>
+    </item>
+
+    <!-- Thanh 2 -->
+    <item android:top="80dp" android:start="20dp" android:end="20dp" android:bottom="150dp">
+        <shape android:shape="rectangle">
+            <size android:height="40dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="@color/color_surface"/>
+        </shape>
+    </item>
+
+    <item android:top="120dp" android:start="20dp" android:end="20dp" android:bottom="110dp">
+        <shape android:shape="rectangle">
+            <size android:height="40dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="@color/color_surface"/>
+        </shape>
+    </item>
+
+    <item android:top="160dp" android:start="20dp" android:end="20dp" android:bottom="70dp">
+        <shape android:shape="rectangle">
+            <size android:height="40dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="@color/color_surface"/>
+        </shape>
+    </item>
+
+    <item android:top="200dp" android:start="20dp" android:end="20dp" android:bottom="30dp">
+        <shape android:shape="rectangle">
+            <size android:height="40dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="@color/color_surface"/>
+        </shape>
+    </item>
+
+</layer-list>
