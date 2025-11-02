@@ -22,4 +22,8 @@ class UserDataSourceImpl @Inject constructor(
     override suspend fun checkExitsPhone(phone: String): Boolean {
         return userDao.checkExitsPhone(phone)
     }
+
+    override suspend fun setUpPassword(email: String): Int {
+        TODO("Not yet implemented")
+    }
 }

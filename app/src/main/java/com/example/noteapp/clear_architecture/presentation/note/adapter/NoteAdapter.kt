@@ -22,10 +22,7 @@ class NoteAdapter (private val notes : List<NoteModel>) : RecyclerView.Adapter<N
 
     inner class NoteViewHolder(val binding : ItemNotesBinding) : RecyclerView.ViewHolder(binding.root) {
         fun bind(note : NoteModel) {
-            binding.titleNote.text = note.title
-            binding.textNote.text = note.text
-            binding.date.text = note.date
-            binding.purpose.text = note.purpose
+
         }
     }
 }
