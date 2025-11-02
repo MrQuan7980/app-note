@@ -10,4 +10,6 @@ interface UserDataSource {
     suspend fun checkExitsEmail (email : String) : Boolean
 
     suspend fun checkExitsPhone (phone : String) : Boolean
+
+    suspend fun setUpPassword (email: String) : Int
 }
